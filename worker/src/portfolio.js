@@ -11,7 +11,7 @@ Focus: AI products, agentic systems and the interfaces around them; AI security 
 
 ## Experience
 - AI Security Engineer, Santan Intellect Inc. (Ashburn, VA), May 2026 – present
-  - Works with Blue Cross Blue Shield and Aspire Health to turn enterprise transformation initiatives into AI capabilities; mapped each client's AI capabilities to risks and controls and built an AI governance and security framework for each.
+  - Works with healthcare organizations to turn enterprise transformation initiatives into AI capabilities; mapped each client's AI capabilities to risks and controls and built an AI governance and security framework for each.
   - Architected AI governance workflows on ServiceNow AI Control Tower (AICT) and AI Risk & Compliance (AIRC): risk classification, impact assessment and playbook approval pipelines aligned to the EU AI Act and NIST AI RMF, for a healthcare patient portal.
   - Configured ServiceNow AI Agent Studio agents with least-privilege ACL-based custom roles; built Agent-to-Agent (A2A) OAuth flows with FastAPI as a secure proxy.
   - Fixed AICT/AIRC automation gaps (Advanced Risk Assessment migration, RAM configuration, Post Assessment Actions) for end-to-end risk score roll-up and automated risk/control mapping.
